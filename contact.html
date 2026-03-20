@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | MadeByTali</title>
+  <meta name="description" content="Get in touch with Thalia Stafford — open for projects, collaborations, and conversations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a class="nav__logo" href="index.html">Made<span>By</span>Tali</a>
+    <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero__content">
+      <span class="section-label">Reach Out</span>
+      <h1 class="section-title">Let's Chat!</h1>
+      <p class="section-body section-body--light">
+        Open to project collaborations, conversations, or just a friendly hello.
+        I'd love to hear from you.
+      </p>
+    </div>
+  </header>
+
+  <!-- CONTACT BODY -->
+  <section class="section-pad" style="background:var(--offwhite)">
+    <div class="contact-page__inner container">
+
+      <!-- Left: Info cards -->
+      <div>
+        <span class="section-label fade-up">Contact Info</span>
+        <h2 class="section-title fade-up fade-up-delay-1">Get in Touch</h2>
+        <p class="section-body fade-up fade-up-delay-2" style="margin-bottom:2rem">
+          Reach out to chat about projects, collaborations, or just to say hello!
+          I'm always happy to connect and share ideas.
+        </p>
+
+        <div class="contact-card fade-up fade-up-delay-2">
+          <div class="contact-card__label">Email</div>
+          <div class="contact-card__value">
+            <a href="mailto:thalia.stafford@snhu.edu">thalia.stafford@snhu.edu</a>
+          </div>
+        </div>
+
+        <div class="contact-card fade-up fade-up-delay-3">
+          <div class="contact-card__label">Location</div>
+          <div class="contact-card__value">Southern New Hampshire University</div>
+        </div>
+
+        <div class="contact-card fade-up fade-up-delay-3">
+          <div class="contact-card__label">Availability</div>
+          <div class="contact-card__value">Open to collaborations &amp; internships</div>
+        </div>
+
+        <!-- Social links -->
+        <div class="contact-socials fade-up fade-up-delay-4">
+          <a href="https://github.com/talitala" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 1a7 7 0 00-2.213 13.64c.35.065.478-.152.478-.337v-1.178c-1.947.423-2.357-.941-2.357-.941-.318-.809-.777-1.024-.777-1.024-.635-.434.048-.425.048-.425.702.049 1.072.72 1.072.72.624 1.069 1.637.76 2.037.582.063-.452.244-.76.444-.935C5.116 10.9 3.4 10.27 3.4 7.47c0-.759.271-1.38.716-1.867-.072-.175-.31-.883.068-1.84 0 0 .584-.187 1.912.713A6.66 6.66 0 018 4.128c.59.003 1.185.08 1.74.233 1.327-.9 1.91-.713 1.91-.713.38.957.141 1.665.07 1.84.446.487.714 1.108.714 1.867 0 2.807-1.718 3.426-3.354 3.607.264.227.499.674.499 1.357v2.013c0 .187.127.406.482.337A7.001 7.001 0 008 1z" fill="currentColor"/>
+            </svg>
+            GitHub
+          </a>
+          <a href="https://www.instagram.com/craftycreationssnhu/" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="13" height="13" rx="3.5" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="11.5" cy="4.5" r=".75" fill="currentColor"/>
+            </svg>
+            Instagram
+          </a>
+          <a href="https://bunnefit.com/" target="_blank" rel="noopener noreferrer" class="social-btn">
+            🐰 Bunnefit
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="fade-up fade-up-delay-1">
+        <div style="background:var(--white);border-radius:var(--radius-xl);padding:3rem;box-shadow:var(--shadow-sm)">
+          <h3 style="font-family:var(--font-serif);font-size:1.5rem;font-weight:600;color:var(--dark);margin-bottom:1.8rem">Send a Message</h3>
+          <form class="contact-form" novalidate>
+            <div class="contact-form__row">
+              <div>
+                <label for="name" style="display:block;font-size:.85rem;font-weight:600;color:var(--mid);margin-bottom:.4rem">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Thalia Stafford" autocomplete="name" />
+              </div>
+              <div>
+                <label for="email" style="display:block;font-size:.85rem;font-weight:600;color:var(--mid);margin-bottom:.4rem">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="hello@example.com" required autocomplete="email" />
+              </div>
+            </div>
+
+            <div>
+              <label for="subject" style="display:block;font-size:.85rem;font-weight:600;color:var(--mid);margin-bottom:.4rem">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project collaboration, internship, just saying hi…" />
+            </div>
+
+            <div>
+              <label for="message" style="display:block;font-size:.85rem;font-weight:600;color:var(--mid);margin-bottom:.4rem">Message *</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me what you're working on, or just say hello!" required></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn-primary">Send Message ✉️</button>
+            </div>
+
+            <p class="form-success" role="status">Thanks for reaching out! I'll get back to you soon 🌸</p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAP / CAMPUS STRIP -->
+  <section class="section-pad text-center" style="background:var(--dark)">
+    <div class="fade-up" style="max-width:600px;margin:0 auto">
+      <span class="section-label" style="color:var(--pink-light)">Based At</span>
+      <h2 class="section-title section-title--light">Southern New Hampshire University</h2>
+      <p class="section-body section-body--light" style="margin-bottom:2rem">
+        Manchester, NH — studying, building, and making every day.
+      </p>
+      <a href="mailto:thalia.stafford@snhu.edu" class="btn btn-primary">Email Me Directly</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="index.html" class="footer__logo">Made<span>By</span>Tali</a>
+    <ul class="footer__links">
+      <li><a href="#">Resume</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <span class="footer__copy">© <span class="js-year"></span>. All rights reserved.</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

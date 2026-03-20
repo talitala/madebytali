@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thalia Stafford | MadeByTali</title>
+  <meta name="description" content="Thalia Stafford's creative tech portfolio — where code meets creativity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a class="nav__logo" href="index.html">Made<span>By</span>Tali</a>
+    <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__particles" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">Portfolio · CS &amp; Design</p>
+      <h1 class="hero__title">
+        Thalia<br />
+        <em>Stafford</em>
+      </h1>
+      <p class="hero__tagline">
+        Where code meets creativity — building intuitive apps, creative systems,
+        and experiences that make technology approachable.
+      </p>
+      <div class="hero__cta">
+        <a href="portfolio.html" class="btn btn-primary">View My Work</a>
+        <a href="contact.html" class="btn btn-ghost">Let's Chat</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="home-about section-pad" id="about">
+    <div class="home-about__inner container">
+
+      <div class="home-about__img-wrap fade-up">
+        <div class="home-about__img">
+          <img src="images/portrait.jpg" alt="Portrait of Thalia Stafford" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-lg);">
+        </div>
+        <div class="home-about__img-accent" aria-hidden="true"></div>
+      </div>
+
+      <div>
+        <span class="section-label fade-up">About Me</span>
+        <h2 class="section-title fade-up fade-up-delay-1">Hi, I am<br />Thalia!</h2>
+        <p class="section-body fade-up fade-up-delay-2">
+          I'm a computer science major with a graphic design minor at
+          <strong>Southern New Hampshire University</strong>. I'm passionate
+          about creating systems and experiences that are intuitive,
+          user-friendly, and approachable.
+        </p>
+        <p class="section-body mt-1 fade-up fade-up-delay-2">
+          My work blends development, design, and research to solve real-world
+          problems in thoughtful, human-centered ways. I enjoy building apps,
+          exploring simulations, and leading creative projects that empower others.
+        </p>
+
+        <div class="home-about__stats fade-up fade-up-delay-3">
+          <div>
+            <div class="stat__num">CS</div>
+            <div class="stat__label">Major @ SNHU</div>
+          </div>
+          <div>
+            <div class="stat__num">GD</div>
+            <div class="stat__label">Design Minor</div>
+          </div>
+          <div>
+            <div class="stat__num">3+</div>
+            <div class="stat__label">Projects Shipped</div>
+          </div>
+        </div>
+
+        <div class="home-about__links fade-up fade-up-delay-4">
+          <a href="contact.html" class="btn btn-primary">Contact Me</a>
+          <a href="portfolio.html" class="btn btn-soft">Portfolio</a>
+          <a href="#" class="btn btn-soft">Resume ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS STRIP -->
+  <section class="home-projects section-pad" id="projects">
+    <div class="home-projects__header fade-up">
+      <span class="section-label">Blending Tech &amp; Design</span>
+      <h2 class="section-title">Featured Work</h2>
+      <p class="section-body">A selection of projects that combine technical problem-solving with thoughtful design.</p>
+    </div>
+
+    <div class="projects-grid container">
+
+      <a href="https://bunnefit.com/" target="_blank" rel="noopener noreferrer" class="project-card fade-up">
+        <div class="project-card__emoji" style="background:linear-gradient(135deg,#f5d4dc,#fdf0f3);display:flex;align-items:center;justify-content:center;">
+          <img src="images/projects/bunnefit/bunnefit_demo.png" alt="Bunnefit app screenshot" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none';this.parentElement.innerHTML='🐰<div style=font-size:1rem;color:var(--mid);margin-top:1rem>Bunnefit</div>';">
+        </div>
+        <div class="project-card__body">
+          <span class="project-tag">App Development</span>
+          <h3 class="project-card__title">Bunnefit: Symptom Log App</h3>
+          <p class="project-card__desc">
+            A playful wellness app designed to make habit and symptom tracking rewarding and approachable,
+            with a focus on delightful UX and positive reinforcement.
+          </p>
+          <span class="project-card__link">
+            See More
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <a href="https://github.com/talitala/Undergraduate_Research" target="_blank" rel="noopener noreferrer" class="project-card fade-up fade-up-delay-1">
+        <div class="project-card__emoji" style="background:linear-gradient(135deg,#1a1015,#3d2830);display:flex;align-items:center;justify-content:center;">
+          <img src="images/projects/code.png" alt="AI Research code" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none';this.parentElement.innerHTML='🤖<div style=font-size:1rem;color:#f5d4dc;margin-top:1rem>AI Research</div>';">
+        </div>
+        <div class="project-card__body">
+          <span class="project-tag">Research · AI</span>
+          <h3 class="project-card__title">Undergraduate Research: AI</h3>
+          <p class="project-card__desc">
+            A life simulation project exploring emergent behavior and autonomous
+            decision-making, developed as part of undergraduate AI research.
+          </p>
+          <span class="project-card__link">
+            See More
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <a href="https://www.instagram.com/craftycreationssnhu/" target="_blank" rel="noopener noreferrer" class="project-card fade-up fade-up-delay-2">
+        <div class="project-card__emoji" style="background:linear-gradient(135deg,#f5d4dc,#f0e0e8);display:flex;align-items:center;justify-content:center;">
+          <img src="images/projects/crafty_creations_icon.jpg" alt="Crafty Creations Club logo" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none';this.parentElement.innerHTML='🎨<div style=font-size:1rem;color:var(--mid);margin-top:1rem>Crafty Creations</div>';">
+        </div>
+        <div class="project-card__body">
+          <span class="project-tag">Community · Leadership</span>
+          <h3 class="project-card__title">Crafty Creations Club</h3>
+          <p class="project-card__desc">
+            I founded this club to bring students together through creativity and
+            technology-driven outreach, bridging the gap between art and code.
+          </p>
+          <span class="project-card__link">
+            See More
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- GALLERY STRIP -->
+  <section class="home-gallery section-pad" id="gallery">
+    <div class="home-gallery__header fade-up">
+      <span class="section-label" style="color:var(--pink-light)">A Glimpse Into Creation</span>
+      <h2 class="section-title section-title--light">Handcrafted with Love</h2>
+      <p class="section-body section-body--light">Custom jewelry and fiber arts, designed and crafted from start to finish.</p>
+    </div>
+
+    <div class="gallery-grid container">
+      <div class="gallery-item fade-up">
+        <img src="images/projects/ttt/pink_tree.jpg" alt="Pink blossom tree sculpture" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-md);" loading="lazy">
+      </div>
+      <div class="gallery-item fade-up fade-up-delay-1">
+        <img src="images/projects/ttt/pink_pendant.JPG" alt="Pink heart pendant" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-md);" loading="lazy">
+      </div>
+      <div class="gallery-item gallery-item--tall fade-up fade-up-delay-2">
+        <img src="images/projects/ttt/green_tree.JPG" alt="Green tree sculpture" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-md);" loading="lazy">
+      </div>
+      <div class="gallery-item fade-up fade-up-delay-3">
+        <img src="images/projects/ttt/purple_tree.JPG" alt="Purple tree sculpture" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-md);" loading="lazy">
+      </div>
+      <div class="gallery-item fade-up fade-up-delay-4">
+        <img src="images/projects/ttt/necklace.JPG" alt="Handcrafted necklace" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-md);" loading="lazy">
+      </div>
+    </div>
+
+    <p class="gallery-caption">Custom jewelry &amp; fiber arts — made by hand, made with care.</p>
+  </section>
+
+  <!-- CONTACT STRIP -->
+  <section class="home-contact section-pad" id="contact">
+    <div class="home-contact__inner container">
+
+      <div class="fade-up">
+        <span class="section-label">Let's Chat!</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-body">
+          Reach out to chat about projects, collaborations, or just to say hello!
+          I'm always happy to connect and share ideas.
+        </p>
+        <div class="contact-detail mt-2">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M3 4h12a1 1 0 011 1v8a1 1 0 01-1 1H3a1 1 0 01-1-1V5a1 1 0 011-1z" stroke="var(--pink)" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M2 5l7 5 7-5" stroke="var(--pink)" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <a href="/cdn-cgi/l/email-protection#25514d44494c440b56514443434a574165564b4d500b404150"><span class="__cf_email__" data-cfemail="90e4f8f1fcf9f1bee3e4f1f6f6ffe2f4d0e3fef8e5bef5f4e5">[email&#160;protected]</span></a>
+        </div>
+      </div>
+
+      <form class="contact-form fade-up fade-up-delay-1" novalidate>
+        <div class="contact-form__row">
+          <input type="text" placeholder="Your Name" autocomplete="name" />
+          <input type="email" placeholder="Email Address *" required autocomplete="email" />
+        </div>
+        <textarea placeholder="Your Message *" required rows="5"></textarea>
+        <div>
+          <button type="submit" class="btn btn-primary">Send Message ✉️</button>
+        </div>
+        <p class="form-success" role="status">Thanks! I'll get back to you soon 🌸</p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="index.html" class="footer__logo">Made<span>By</span>Tali</a>
+    <ul class="footer__links">
+      <li><a href="#">Resume</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <span clas

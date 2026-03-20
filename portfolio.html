@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | MadeByTali</title>
+  <meta name="description" content="Projects by Thalia Stafford — apps, research, design, and community work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a class="nav__logo" href="index.html">Made<span>By</span>Tali</a>
+    <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero">
+    <div class="page-hero__content">
+      <span class="section-label">My Work</span>
+      <h1 class="section-title">Portfolio</h1>
+      <p class="section-body section-body--light">
+        Projects that blend development, design, research, and community —
+        each one built with intention.
+      </p>
+    </div>
+  </header>
+
+  <!-- PORTFOLIO -->
+  <section class="section-pad" style="background:var(--offwhite)">
+    <div class="container">
+
+      <!-- Filters -->
+      <div class="portfolio-filters fade-up" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="app">App Dev</button>
+        <button class="filter-btn" data-filter="research">Research</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="community">Community</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="portfolio-grid">
+
+        <!-- Bunnefit -->
+        <a
+          href="https://bunnefit.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="portfolio-card fade-up"
+          data-tags="app design"
+        >
+          <div class="portfolio-card__cover">
+            <img src="images/projects/bunnefit/bunnefit_icon.png" alt="Bunnefit app icon" style="width:100%;height:100%;object-fit:cover;">
+            <div class="portfolio-card__cover-badge">
+              <span class="project-tag">App Development</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <div class="portfolio-card__meta">
+              <span>2025 – 2026</span>
+              <span>Personal Project</span>
+            </div>
+            <h2 class="portfolio-card__title">Bunnefit: Symptom Log App</h2>
+            <p class="portfolio-card__desc">
+              A playful wellness app designed to make habit and symptom tracking rewarding
+              and approachable. Features a bunny companion, streak system, and gentle reminders
+              that keep the experience feel warm — never clinical. Designed and developed end-to-end.
+            </p>
+            <div class="portfolio-card__tags">
+              <span class="portfolio-card__tag">UX Design</span>
+              <span class="portfolio-card__tag">Mobile App</span>
+              <span class="portfolio-card__tag">Health Tech</span>
+              <span class="portfolio-card__tag">Figma</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- AI Research -->
+        <a
+          href="https://github.com/talitala/Undergraduate_Research"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="portfolio-card fade-up fade-up-delay-1"
+          data-tags="research"
+        >
+          <div class="portfolio-card__cover">
+            <img src="images/projects/code.png" alt="AI Research code" style="width:100%;height:100%;object-fit:cover;">
+            <div class="portfolio-card__cover-badge">
+              <span class="project-tag">Research · AI</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <div class="portfolio-card__meta">
+              <span>2025</span>
+              <span>SNHU Research</span>
+            </div>
+            <h2 class="portfolio-card__title">Undergraduate Research: AI Life Simulation</h2>
+            <p class="portfolio-card__desc">
+              A life simulation project that models autonomous agents making decisions in a
+              dynamic environment. Explores emergent behavior — how simple local rules give
+              rise to complex global patterns. Built as independent research at SNHU.
+            </p>
+            <div class="portfolio-card__tags">
+              <span class="portfolio-card__tag">Python</span>
+              <span class="portfolio-card__tag">Simulation</span>
+              <span class="portfolio-card__tag">Emergent AI</span>
+              <span class="portfolio-card__tag">Research</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Crafty Creations Club -->
+        <a
+          href="https://www.instagram.com/craftycreationssnhu/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="portfolio-card fade-up"
+          data-tags="community design"
+        >
+          <div class="portfolio-card__cover">
+            <img src="images/projects/crafty_creations_icon.jpg" alt="Crafty Creations Club logo" style="width:100%;height:100%;object-fit:cover;">
+            <div class="portfolio-card__cover-badge">
+              <span class="project-tag">Community · Leadership</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <div class="portfolio-card__meta">
+              <span>2024 – Present</span>
+              <span>SNHU Club · Founder</span>
+            </div>
+            <h2 class="portfolio-card__title">Crafty Creations Club</h2>
+            <p class="portfolio-card__desc">
+              I founded the Crafty Creations Club at SNHU to bring students together through
+              creativity and technology-driven outreach. The club bridges art and code through
+              workshops, events, and collaborative projects — welcoming makers of all kinds.
+            </p>
+            <div class="portfolio-card__tags">
+              <span class="portfolio-card__tag">Leadership</span>
+              <span class="portfolio-card__tag">Community Building</span>
+              <span class="portfolio-card__tag">Event Planning</span>
+              <span class="portfolio-card__tag">Social Media</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- MadeByTali (this site) -->
+        <a
+          href="index.html"
+          class="portfolio-card fade-up fade-up-delay-1"
+          data-tags="design app"
+        >
+          <div class="portfolio-card__cover">
+            <img src="images/projects/ttt/TTT_Logo.JPG" alt="MadeByTali logo" style="width:100%;height:100%;object-fit:cover;">
+            <div class="portfolio-card__cover-badge">
+              <span class="project-tag">Web Design</span>
+            </div>
+          </div>
+          <div class="portfolio-card__body">
+            <div class="portfolio-card__meta">
+              <span>2025 – 2026</span>
+              <span>Personal Portfolio</span>
+            </div>
+            <h2 class="portfolio-card__title">MadeByTali — Portfolio Site</h2>
+            <p class="portfolio-card__desc">
+              This very site! Designed and built to reflect my personality and showcase my
+              work in an engaging, accessible way. Focused on clean typography, thoughtful
+              layout, and a warm pink palette that feels distinctly me.
+            </p>
+            <div class="portfolio-card__tags">
+              <span class="portfolio-card__tag">HTML / CSS / JS</span>
+              <span class="portfolio-card__tag">Responsive</span>
+              <span class="portfolio-card__tag">Accessibility</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="section-pad text-center" style="background:var(--white)">
+    <div class="fade-up" style="max-width:500px;margin:0 auto">
+      <span class="section-label">Have a Project in Mind?</span>
+      <h2 class="section-title">Let's Build Something Together</h2>
+      <p class="section-body" style="margin-bottom:2rem">
+        Whether it's an app, a design challenge, or a research collaboration, I'm always
+        open to interesting opportunities.
+      </p>
+      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="index.html" class="footer__logo">Made<span>By</span>Tali</a>
+    <ul class="footer__links">
+      <li><a href="#">Resume</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <span class="footer__copy">© <span class="js-year"></span>. All rights reserved.</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
